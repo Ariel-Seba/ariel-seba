@@ -67,13 +67,6 @@ Puedes ver todas mis certificaciones verificadas en mi perfil oficial de Credly:
 
 ---
 
-## 📊 GitHub Stats
-
-![Stats](https://github-readme-stats.vercel.app/api?username=Ariel-Seba&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Ariel-Seba&layout=compact&theme=tokyonight)
-
----
-
 ## 📫 Conecta conmigo | Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/ariel-a-seba/)  
