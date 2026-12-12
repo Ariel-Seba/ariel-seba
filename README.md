@@ -51,19 +51,22 @@ Puedes ver todas mis certificaciones verificadas en mi perfil oficial de Credly:
 
 ## 🔭 Actualmente trabajando en | Currently working on
 
-- Implementación de **Landing Zones seguras en AWS** con Control Tower y AFT  
-- Automatización de **remediaciones con AWS Config y StackSets**  
-- Despliegues CI/CD en **CodePipeline + Terraform**  
-- Seguridad de **IA generativa** con Amazon Bedrock Guardrails  
-- Integraciones de **Active Directory on-premises y AWS IAM Identity Center**
+- Plataformas de **seguridad cloud en AWS**: assessments con Prowler, reportes y consolas de despliegue serverless  
+- **Kubernetes y GitOps** (ArgoCD, Velero, MinIO) — Diplomatura DevOps UNC  
+- **Tuxxar**: consultoría en seguridad, cloud AWS y servicios profesionales → [tuxxar.com.ar](https://tuxxar.com.ar)  
+- Remediaciones automáticas con **AWS Config y StackSets**, y CI/CD con **Terraform**  
+- Seguridad de **IA generativa** con Amazon Bedrock Guardrails
 
 ---
 
 ## 🌟 Proyectos destacados | Featured Projects
 
-- [Bedrock_Guardrails](https://github.com/Ariel-Seba/Bedrock_Guardrails)  
-  🚀 Aplicación Python para aplicar mecanismos de guardrail de seguridad sobre Amazon Bedrock.  
-  Python app implementing security guardrails for Amazon Bedrock.
+- [secplatform](https://github.com/Ariel-Seba/secplatform) — Plataforma modular de operaciones de seguridad (Docker, FastAPI, Next.js, Checkov CI/CD).
+- [k8s-practica2](https://github.com/Ariel-Seba/k8s-practica2) — Laboratorio Kubernetes con GitOps, ArgoCD, Velero y MinIO.
+- [webapp-cloudfront](https://github.com/Ariel-Seba/webapp-cloudfront) — Web estática serverless con CI/CD y AWS CloudFront.
+- [Bedrock_Guardrails](https://github.com/Ariel-Seba/Bedrock_Guardrails) — Guardrails de seguridad sobre Amazon Bedrock.
+- [waf-acl-monitor](https://github.com/Ariel-Seba/waf-acl-monitor) — Alertas de cambios en reglas de AWS WAF.
+- [tuxxar-web](https://github.com/Ariel-Seba/tuxxar-web) — Sitio de Tuxxar.
 
 ---
 
