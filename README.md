@@ -62,11 +62,8 @@ Puedes ver todas mis certificaciones verificadas en mi perfil oficial de Credly:
 ## 🌟 Proyectos destacados | Featured Projects
 
 - [secplatform](https://github.com/Ariel-Seba/secplatform) — Plataforma modular de operaciones de seguridad (Docker, FastAPI, Next.js, Checkov CI/CD).
-- [k8s-practica2](https://github.com/Ariel-Seba/k8s-practica2) — Laboratorio Kubernetes con GitOps, ArgoCD, Velero y MinIO.
-- [webapp-cloudfront](https://github.com/Ariel-Seba/webapp-cloudfront) — Web estática serverless con CI/CD y AWS CloudFront.
 - [Bedrock_Guardrails](https://github.com/Ariel-Seba/Bedrock_Guardrails) — Guardrails de seguridad sobre Amazon Bedrock.
 - [waf-acl-monitor](https://github.com/Ariel-Seba/waf-acl-monitor) — Alertas de cambios en reglas de AWS WAF.
-- [tuxxar-web](https://github.com/Ariel-Seba/tuxxar-web) — Sitio de Tuxxar.
 
 ---
 
